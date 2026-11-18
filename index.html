@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Mental</title>
+    <link rel="stylesheet" href="philo.css" />
+    <script defer src="sophia.js"></script>
+</head>
+<body>
+    <header>
+        <p>Filosofia<br>Docente: Ma. Gabriela Mesquita</p>
+        <a href='https://www.ufpe.br' target=#><img src='logo-ufpe.png'></a>
+    </header>
+
+    <main>
+        <button id="titulo" type="button" aria-expanded="false" aria-controls="periodos">
+            <h1>História da Filosofia</h1>
+        </button>
+        <div id="periodos" hidden>
+            <article class="periodo">
+                <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-antiga">Filosofia Antiga</button>
+                <div class="periodo-conteudo" id="conteudo-antiga" hidden>
+                    <p>Conteúdo sobre a Filosofia Antiga.</p>
+                </div>
+            </article>
+            <article class="periodo">
+                <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-grego">Apogeu Grego</button>
+                <div class="periodo-conteudo" id="conteudo-grego" hidden>
+                    <p>Conteúdo sobre o Apogeu Grego.</p>
+                </div>
+            </article>
+            <article class="periodo">
+                <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-medieval">Filosofia Medieval</button>
+                <div class="periodo-conteudo" id="conteudo-medieval" hidden>
+                    <p>Conteúdo sobre a Filosofia Medieval.</p>
+                </div>
+            </article>
+            <article class="periodo">
+                <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-moderna">Filosofia Moderna</button>
+                <div class="periodo-conteudo" id="conteudo-moderna" hidden>
+                    <p>Conteúdo sobre a Filosofia Moderna.</p>
+                </div>
+            </article>
+            <article class="periodo">
+                <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-contemporanea">Filosofia Contemporânea</button>
+                <div class="periodo-conteudo" id="conteudo-contemporanea" hidden>
+                    <p>Conteúdo sobre a Filosofia Contemporânea.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>Discente: Sâmia Fernandes<br>Direito - M1</p>
+        <a href='https://www.ufpe.br' target=#><img src='logo-reduzida.png'></a>
+    </footer>
+</body>
+</html>

@@ -10,9 +10,6 @@ header{
     align-items: center;
     /* box-shadow: 0 1px 7px rgba(0, 0, 0, 0.15)!important;  */
     padding: 1em 10em;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
     /* width: 100%; */
 }
 header img{
@@ -23,11 +20,57 @@ p{
 }
 main{
     display: flex;
-    background-color:rgb(255, 255, 240);
+    flex-direction: column;
+    gap: 1em;
+    background-color:rgb(255, 255, 245);
     align-items: center;
     justify-content: center;
     padding: 1em;
+    min-height: 30em;
+    box-sizing: border-box;
 }
+#titulo{
+    cursor: pointer;
+    font-family: inherit;
+    font-size: inherit;
+    border: 1px rgb(85, 17, 17) solid;
+    border-radius: 15px;
+    padding: 1em 2em;
+    background-color: rgb(85, 17, 17);
+    color: white;
+}
+#periodos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+}
+#periodos[hidden]{
+    display: none;
+}
+#periodos > .periodo{
+    border: 1px solid rgb(85, 17, 17);
+    border-radius: 10px;
+    padding: 1em;
+}
+.periodo-titulo{
+    border: 0;
+    background: transparent;
+    color: black;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+}
+.periodo-conteudo{
+    min-width: 12em;
+    margin-top: 1em;
+}
+.periodo-conteudo[hidden]{
+    display: none;
+}
+h1{font-size: 20px}
+h2{font-size: 16px;}
 footer{
     display: flex;
     color: white;
