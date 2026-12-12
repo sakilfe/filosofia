@@ -96,13 +96,13 @@ const dadosPeriodos = [
                 id: "agostinho",
                 nome: "Santo Agostinho",
                 datas: "354 - 430",
-                conteudo: "•influenciado por Platão;\n• o que pertence ao divino está além da matéria;\n• doutrina do pecado original;\n• liberdade é equivalente à rejeição da necessidade que a matéria (corpo) emana;\n• não tem como se separar completamente de Deus, pois ele é o fundamento da realidade;\n• inferno: a alma encarando o limite do nada (afastamento de Deus)"
+                conteudo: "• influenciado por Platão;\n• o que pertence ao divino está além da matéria;\n• doutrina do pecado original;\n• liberdade é equivalente à rejeição da necessidade que a matéria (corpo) emana;\n• não tem como se separar completamente de Deus, pois ele é o fundamento da realidade;\n• inferno: a alma encarando o limite do nada (afastamento de Deus)"
             },
             {
                 id: "tomas-aquino",
                 nome: "São Tomás de Aquino",
                 datas: "1225 – 1274",
-                conteudo: "•influenciado por Aristóteles;\n• a fé não é necessária para alcançar a salvação;\n• o propósito do ser humano está no conhecimento que Deus o dá para diferenciá-lo;\n• a realidade se estrutura no meio de dois argumentos: contingente e necessário;\n• Deus, enquanto racionalidade plena, grau supremo de perfeição, organiza toda a realidade, mantendo-a estruturada"
+                conteudo: "• influenciado por Aristóteles;\n• a fé não é necessária para alcançar a salvação;\n• o propósito do ser humano está no conhecimento que Deus o dá para diferenciá-lo;\n• a realidade se estrutura no meio de dois argumentos: contingente e necessário;\n• Deus, enquanto racionalidade plena, grau supremo de perfeição, organiza toda a realidade, mantendo-a estruturada"
             }
         ],
         relacoes: []
@@ -136,7 +136,7 @@ const dadosPeriodos = [
                 id: "nietzsche",
                 nome: "Nietzsche",
                 datas: "1844 - 1900",
-                conteudo: "•influenciado por Kant;\n• conhecido como “martelo da moral” por ser contra a estrutura;\n• valor é unidade de poder;\n• a humanidade se desloca do poder natural (poder acontecer) para o poder moral (permissão de fazer);\n• transvaloração: inversão de polaridade de valores;\n• moral do senhor vs. moral do escravo;\n• crítica à tradição cristã por seu culto à fraqueza;\n• “Deus está morto”: não existe juiz de moral, você é o responsável pelas suas ações"
+                conteudo: "• influenciado por Kant;\n• conhecido como “martelo da moral” por ser contra a estrutura;\n• valor é unidade de poder;\n• a humanidade se desloca do poder natural (poder acontecer) para o poder moral (permissão de fazer);\n• transvaloração: inversão de polaridade de valores;\n• moral do senhor vs. moral do escravo;\n• crítica à tradição cristã por seu culto à fraqueza;\n• “Deus está morto”: não existe juiz de moral, você é o responsável pelas suas ações"
             }
         ],
         relacoes: []
