@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mapa Mental</title>
-    <link rel="stylesheet" href="philo.css" />
-    <script defer src="sophia.js"></script>
+    <link rel="stylesheet" href="philo.css?v=thinker-scroll-spacing" />
+    <script defer src="sophia.js?v=thinker-scroll-spacing"></script>
 </head>
 <body>
     <header>
@@ -16,51 +16,25 @@
 
     <main>
         <div class="mapa" aria-label="Mapa da História da Filosofia">
-            <button id="titulo" type="button" aria-expanded="false" aria-controls="periodos">
-                <h1>História da Filosofia</h1>
-            </button>
+            <svg id="linhas-mapa" aria-hidden="true"></svg>
+            <div id="titulo-fixo">
+                <button id="titulo" type="button" aria-expanded="false" aria-controls="periodos">
+                    <h1>História da Filosofia</h1>
+                </button>
+            </div>
             <div id="periodos" hidden>
-                <svg id="linhas-mapa" aria-hidden="true"></svg>
-                <article class="periodo periodo-antiga" data-periodo="antiga">
-                    <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-antiga">Filosofia Antiga (VII a V a.C.)</button>
-                    <div class="periodo-conteudo" id="conteudo-antiga" hidden>
-                        <p style="font-size: 14px;">A mitologia (explicação metafórica e religiosa do início ou funcionamento de algo da realidade) era a guia do conhecimento, 
-                            mas a Filosofia Antiga surge com a transição do pensamento mítico para o racional. O “como?” fundamenta o pensamento.</p>
+                <div id="lista-periodos" class="lista-periodos"></div>
+                <section id="detalhes-periodo" class="detalhes-periodo" hidden aria-live="polite">
+                    <h2 id="titulo-detalhes-periodo">Pensadores</h2>
+                    <p id="descricao-detalhes-periodo"></p>
+                    <div id="rede-pensadores" class="rede-pensadores">
+                        <div id="conteudo-rede-pensadores" class="conteudo-rede-pensadores">
+                            <svg id="linhas-pensadores" aria-hidden="true"></svg>
+                            <div id="lista-pensadores" class="lista-pensadores"></div>
+                        </div>
                     </div>
-                    <button class="abrir-completo" type="button" aria-expanded="false" data-periodo="antiga" title="Abrir conteúdo completo">+</button>
-                    <div class="conteudo-mesmo" data-periodo="antiga" hidden>
-                        <p>Filosofia como postura: <i>phylos</i> (amor à prática) + <i>sophia</i> (entendimento, conhecimento, busca)</p>
-                    </div>
-                    <div class="conteudo-mesmo" data-periodo="antiga" hidden>
-                        <p>Pré-Socráticos (busca pela <i>arché</i> - substância primária original):<br>
-                        • Tales de Mileto (624 a.C. a 546 a.C.), considerado o primeiro filósofo, tinha a <b>água</b> como <i>arché</i>;
-                        </p>
-                    </div>
-                </article>
-                <article class="periodo periodo-grego">
-                    <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-grego">Apogeu Grego (V a IV a.C.)</button>
-                    <div class="periodo-conteudo" id="conteudo-grego" hidden>
-                        <p>Conteúdo sobre o Apogeu Grego.</p>
-                    </div>
-                </article>
-                <article class="periodo periodo-medieval">
-                    <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-medieval">Filosofia Medieval (V a XV)</button>
-                    <div class="periodo-conteudo" id="conteudo-medieval" hidden>
-                        <p>Conteúdo sobre a Filosofia Medieval.</p>
-                    </div>
-                </article>
-                <article class="periodo periodo-moderna">
-                    <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-moderna">Filosofia Moderna (XVII a XIX)</button>
-                    <div class="periodo-conteudo" id="conteudo-moderna" hidden>
-                        <p>Conteúdo sobre a Filosofia Moderna.</p>
-                    </div>
-                </article>
-                <article class="periodo periodo-contemporanea">
-                    <button class="periodo-titulo" type="button" aria-expanded="false" aria-controls="conteudo-contemporanea">Filosofia Contemporânea (XX a XXI)</button>
-                    <div class="periodo-conteudo" id="conteudo-contemporanea" hidden>
-                        <p>Conteúdo sobre a Filosofia Contemporânea.</p>
-                    </div>
-                </article>
+                    <button id="minimizar-periodo" type="button">Minimizar</button>
+                </section>
             </div>
         </div>
     </main>
