@@ -153,33 +153,33 @@ main {
 }
 
 .periodo-antiga {
-    left: 360px;
+    left: 10%;
     top: 55px;
     --periodo-cor: #2563EB;
 }
 
 .periodo-grego {
-    left: calc(100% - 330px);
-    top: 100px;
+    left: calc(100% - 450px);
+    top: 80px;
     --periodo-cor: #16A34A;
 }
 
 .periodo-medieval {
-    left: 70px;
-    top: 590px;
+    left: 0;
+    top: 600px;
     --periodo-cor: #EA580C;
 }
 
 .periodo-moderna {
     left: 50%;
-    top: 520px;
+    top: 550px;
     --periodo-cor: #9333EA;
     transform: translateX(-50%);
 }
 
 .periodo-contemporanea {
-    left: calc(100% - 400px);
-    top: 590px;
+    left: calc(100% - 350px);
+    top: 620px;
     --periodo-cor: #DB2777;
 }
 
